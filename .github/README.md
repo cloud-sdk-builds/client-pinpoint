@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-pinpoint`](https://www.npmjs.com/package/@aws-sdk/client-pinpoint/v/3.1191.0).
+[`@aws-sdk/client-pinpoint`](https://www.npmjs.com/package/@aws-sdk/client-pinpoint/v/3.1192.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-pinpoint - [https://cloud-sdk-builds.github.io/?sdk=client-pinpoint](https://cloud-sdk-builds.github.io/?sdk=client-pinpoint)
-- @aws-sdk/client-pinpoint v3.1191.0 - [https://cloud-sdk-builds.github.io/?sdk=client-pinpoint&version=3.1191.0](https://cloud-sdk-builds.github.io/?sdk=client-pinpoint&version=3.1191.0)
+- @aws-sdk/client-pinpoint v3.1192.0 - [https://cloud-sdk-builds.github.io/?sdk=client-pinpoint&version=3.1192.0](https://cloud-sdk-builds.github.io/?sdk=client-pinpoint&version=3.1192.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1191.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1192.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-jX9D55O35PjoN/0IdpzLI4UYMu0iB9EtalwYj6H7obzSjCdRcgTcIVTs1S/q9Hx6
+sha384-NO5dcfc0WpCY4vl2sO3edTLjGjdzq1YkSSL/MQiXLEvO9+Bosr3n9UvYKPYX+ylr
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-pinpoint": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1191.0/index.min.mjs"
+            "@aws-sdk/client-pinpoint": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1192.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1191.0/index.min.mjs": "sha384-jX9D55O35PjoN/0IdpzLI4UYMu0iB9EtalwYj6H7obzSjCdRcgTcIVTs1S/q9Hx6"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1192.0/index.min.mjs": "sha384-NO5dcfc0WpCY4vl2sO3edTLjGjdzq1YkSSL/MQiXLEvO9+Bosr3n9UvYKPYX+ylr"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-pinpoint": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1191.0/index.min.mjs"
+                        "@aws-sdk/client-pinpoint": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1192.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1191.0/index.min.mjs": "sha384-jX9D55O35PjoN/0IdpzLI4UYMu0iB9EtalwYj6H7obzSjCdRcgTcIVTs1S/q9Hx6"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-pinpoint@3.1192.0/index.min.mjs": "sha384-NO5dcfc0WpCY4vl2sO3edTLjGjdzq1YkSSL/MQiXLEvO9+Bosr3n9UvYKPYX+ylr"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1191.0`)
+* Always pin to a specific version (`@3.1192.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-pinpoint/blob/refs/tags/3.1191.0/LICENSE
+https://github.com/cloud-sdk-builds/client-pinpoint/blob/refs/tags/3.1192.0/LICENSE
 ```
 
 ---
